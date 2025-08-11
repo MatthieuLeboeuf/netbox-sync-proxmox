@@ -1,0 +1,14 @@
+netbox:
+  host: netbox.example.com
+  port: 443
+  disable_tls: false
+  validate_certificate: true
+  api_token: xyz
+sources:
+  - enabled: true
+    host: pve1.example.com
+    port: 8006
+    disable_tls: false
+    validate_certificate: false
+    token_id: xyz
+    token_secret: xyz
